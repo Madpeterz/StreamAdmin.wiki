@@ -14,7 +14,7 @@ example addon for the "app" service in the stack found in "docker-compose.yml"
 
 the output would look something like this
 
-**### Please do not use this config it maybe out of date, its only here to show adding the volumes to app!**
+### Please do not use this config it maybe out of date, its only here to show adding the volumes to app!
 ```
 # Replace {DOMAIN} with your domain example: https://streamadmin.magicmadpeter.xyz/
 # Replace {DBPASSWORD} with a random password used to sign into phpmyadmin

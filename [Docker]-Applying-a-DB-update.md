@@ -2,7 +2,7 @@
 2. Select the endpoint (Default: local)
 3. Select stacks
 4. Select the streamadmin stack
-5. Select PHPmyadmin and start
+5. Select PHPmyadmin container and start it
 6. Load the PHPmyadmin page using the link on the right
 7. Login using the database details
 8. Select "Streamadmin" database from the left
@@ -13,3 +13,5 @@
 13. Click on the "Raw" button
 14. Copy the text and paste into PHPmyadmin  
 15. Click on "GO"
+16. Go back into Portainer
+17. Select the PHPmyadmin container and stop it

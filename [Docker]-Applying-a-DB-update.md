@@ -8,7 +8,7 @@
 8. Select "Streamadmin" database from the left
 9. Click "Export" then Click on "Go" (to make a backup)
 10. Click SQL
-11. open the SQL update folder on git (https://github.com/Madpeterz/StreamAdmin/tree/main/src/App/Versions/sql)
+11. open the SQL update folder on [gitHub](https://github.com/Madpeterz/StreamAdmin/tree/main/src/App/Versions/sql)
 12. select the version number of your database (example: 1.0.2.0.sql)
 13. Click on the "Raw" button
 14. Copy the text and paste into PHPmyadmin  

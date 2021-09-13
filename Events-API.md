@@ -22,7 +22,7 @@ Json Object
 	 uuid: avatar UUID, 
 	 name: avatar Name,
 	 unixtime: EventHappened@unixtime
-UID: rental UID
+	 UID: rental UID
 }
 ``` 
 these are all the fields that could be in a event, 

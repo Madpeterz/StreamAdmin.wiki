@@ -24,7 +24,8 @@ Json Object
 	 unixtime: EventHappened@unixtime 
 }
 ``` 
-this is the default event message that is created
+these are all the fields that could be in a event, 
+please note depending on the event some fields maybe missing.
 
 Example script
 ----

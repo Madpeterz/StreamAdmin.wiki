@@ -21,7 +21,8 @@ Json Object
 	 server: ServerIP, 
 	 uuid: avatar UUID, 
 	 name: avatar Name,
-	 unixtime: EventHappened@unixtime 
+	 unixtime: EventHappened@unixtime
+         UID: rental UID
 }
 ``` 
 these are all the fields that could be in a event, 

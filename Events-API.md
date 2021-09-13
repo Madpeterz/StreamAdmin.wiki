@@ -1,6 +1,4 @@
-
-The following events can be enabled via the eventsQ (and SL eventsQ server)
-
+The following events can be enabled via the eventsQ (and SL eventsQ server).
 
 Events
 ----

@@ -5,7 +5,7 @@ The following events can be enabled via the eventsQ (and SL eventsQ server)
 Events
 ----
 | Event Name | Triggered on |  Requires version |
-|--|--|--|--|
+|--|--|--|
 | RentalStart  | Renting a stream (even if they have a stream) |  1.0.2.2 |
 | RentalEnd | Rental revoked |  1.0.2.2 |
 | RentalExpire | Expired notice level [via notice server] |  1.0.2.2 |

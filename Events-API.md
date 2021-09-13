@@ -16,7 +16,7 @@ Json Object
 ----
  ```
  {
-	 packagename: Full package name, 
+	 package: Full package name, 
 	 port: Assigned port number, 
 	 server: ServerIP, 
 	 uuid: avatar UUID, 

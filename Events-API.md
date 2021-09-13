@@ -1,12 +1,34 @@
+
 The following events can be enabled via the eventsQ (and SL eventsQ server)
 
 
 Events
-===
+----
+| Event Name | Event Message | Triggered on |  Requires version |
+|--|--|--|--|
+| RentalStart  | JsonObject | Renting a stream (even if they have a stream) |  1.0.2.1 |
+| RentalEnd | JsonObject | Rental revoked |  1.0.2.1 |
+| RentalExpire | JsonObject | Expired notice level [via notice server] |  1.0.2.1 |
+| RentalRenew | JsonObject | Leaving expired notice level [via renew only] |  1.0.2.1 |
 
-Event Name | Event Message | Triggered on  |  Requires version
-RentalStart | ```{packagename: X, port: X, server: X, uuid: avatarUUID, name: avatarName }``` | A user renting a stream (even if they have a stream) |  1.0.2.1
-RentalEnd   | ```{packagename: X, port: X, server: X, uuid: avatarUUID, name: avatarName }``` | a rental being revoked by the admin panel | 1.0.2.1
-RentalExpire | ```{packagename: X, port: X, server: X, uuid: avatarUUID, name: avatarName }``` | a rental switching to the expired notice level | 1.0.2.1
-RentalRenew | ```{packagename: X, port: X, server: X, uuid: avatarUUID, name: avatarName }``` | a rental that was expired switching to any other state | 1.0.2.1
+
+Json Object
+----
+ ```
+ {
+	 packagename: Full package name, 
+	 port: Assigned port number, 
+	 server: ServerIP, 
+	 uuid: avatar UUID, 
+	 name: avatar Name,
+	 unixtime: EventHappened@unixtime 
+}
+``` 
+this is the default event message that is created
+
+Example script
+----
+```
+lsl here
+```
 

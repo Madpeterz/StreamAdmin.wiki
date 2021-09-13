@@ -6,3 +6,5 @@ add the following to the stack under app: -> environment:
         - SITE_CACHE_REDIS_HOST=SA7Dbredis
 ```
 make sure SA7Dbredis is the correct container name in the stack.
+
+new installs do not need todo this.

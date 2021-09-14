@@ -50,8 +50,8 @@ default
             string uuid = getValueOrDefault(eventMessage,"uuid","No uuid");
             string name = getValueOrDefault(eventMessage,"name","No name");
             string unixtime = getValueOrDefault(eventMessage,"unixtime","No unixtime");
-            string UID = getValueOrDefault(eventMessage,"UID","No UID");
-            list bits = [package,port,server,uuid,name,unixtime,UID];
+            string uid = getValueOrDefault(eventMessage,"uid","No uid");
+            list bits = [package,port,server,uuid,name,unixtime,uid];
             llOwnerSay("Event: "+(string)eventName+" = "+llList2CSV(bits));
         }
     }
@@ -62,6 +62,6 @@ save as a new script and add to the server along with: sa7.eventq.[Version]
 
 example output of test script
 ```
-[06:13] Object: Event: RentalExpire = UnitTestPackage, 9004, Testing, 499c3e36-69b3-40e5-9229-0cfa5db30766, Test Buyer, 1631589124, No UID
+[06:13] Object: Event: RentalExpire = UnitTestPackage, 9004, Testing, 499c3e36-69b3-40e5-9229-0cfa5db30766, Test Buyer, 1631589124, d6591784
 ```
 

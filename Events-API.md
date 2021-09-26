@@ -7,7 +7,9 @@ Events
 | RentalStart  | Renting a stream (even if they have a stream) |  1.0.2.2 |
 | RentalEnd | Rental revoked |  1.0.2.2 |
 | RentalExpire | Expired notice level [via notice server] |  1.0.2.2 |
-| RentalRenew | Leaving expired notice level [via renew only] |  1.0.2.2 |
+| RentalRenew | Leaving expired notice level [via renew/proxy only] |  1.0.2.2 |
+| RentalRenewAny | when renewing but not triggering the RentalRenew event [via renew/proxy only] |  1.0.2.3 |
+
 
 
 Json Object
@@ -20,7 +22,8 @@ Json Object
 	 uuid: avatar UUID, 
 	 name: avatar Name,
 	 unixtime: EventHappened@unixtime,
-	 UID: rental UID
+	 UID: rental UID,
+         amount: amount paid
 }
 ``` 
 these are all the fields that could be in a event, 
@@ -51,18 +54,24 @@ default
             string name = getValueOrDefault(eventMessage,"name","No name");
             string unixtime = getValueOrDefault(eventMessage,"unixtime","No unixtime");
             string uid = getValueOrDefault(eventMessage,"uid","No uid");
+            string amount = getValueOrDefault(eventMessage,"amount","-");
             list bits = [package,port,server,uuid,name,unixtime,uid];
-            llOwnerSay("Event: "+(string)eventName+" = "+llList2CSV(bits));
+            if ((eventName == "RentalStart") || (eventName == "RentalRenew") || (eventName == "RentalRenewAny"))
+            {
+                string useEventName = "New";
+                if((eventName == "RentalRenew") || (eventName == "RentalRenewAny")) useEventName = "Renew";
+                string message = ""+
+                "Streamadmin record\n"+
+                "["+useEventName+" account]\n"+
+                "IP:"+server+"\n"+
+                "Port:"+port+"\n"+
+                "Name:"+name+"\n"+
+                "L$"+amount+"";
+                llInstantMessage(llGetOwner(),message);
+            }
         }
     }
 }
 
 ```
 save as a new script and add to the server along with: sa7.eventq.[Version]
-
-example output of test script
-```
-[06:13] Object: Event: RentalExpire = UnitTestPackage, 9004, Testing, 
-499c3e36-69b3-40e5-9229-0cfa5db30766, Test Buyer, 1631589124, d6591784
-```
-

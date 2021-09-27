@@ -3,7 +3,7 @@
 3. Select stacks
 4. Select the streamadmin stack
 5. Select PHPmyadmin container and start it
-6. Load the PHPmyadmin page using the link on the right
+6. Load the PHPmyadmin page using the link on the right "Under published ports"
 7. Login using the database details
 8. Select "Streamadmin" database from the left
 9. Click "Export" then Click on "Go" (to make a backup)

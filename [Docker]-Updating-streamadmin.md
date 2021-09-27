@@ -15,5 +15,5 @@
 15. Click on "GO"
 16. Go back into Portainer
 17. Goto Images and pull "madpeter/streamadmin_r7:latest"
-18. Goto Stacks select Streamadmin and redeploy.
+18. Goto Stacks select Streamadmin, Select "Editor" then click "Update the stack"
 19. Select the PHPmyadmin container and stop.

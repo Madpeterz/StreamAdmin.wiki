@@ -1,5 +1,5 @@
 1. Login to Portainer
-2. Select the endpoint (Default: local)
+2. Select the endpoint (Default: localhost)
 3. Select stacks
 4. Select the streamadmin stack
 5. Select PHPmyadmin container and start it

@@ -16,22 +16,23 @@ Json Object
 ----
 ```
 {
- package: Full package name, 
-port: Assigned port number, 
-server: ServerIP, 
-uuid: avatar UUID, 
-name: avatar Name,
-unixtime: EventHappened@unixtime,
-UID: rental UID,
-amount: amount paid
+    package: Full package name, 
+    port: Assigned port number, 
+    server: ServerIP, 
+    uuid: avatar UUID, 
+    name: avatar Name,
+    unixtime: EventHappened@unixtime,
+    UID: rental UID,
+    amount: amount paid
 }
 ``` 
 Extended object values:
-```
+
 - Renewing a stream for someone else. [From: 1.0.2.4]
-viaProxy: true
-uuidProxy: avatar UUID who paid.
-nameProxy: avatar name who paid.
+```
+    viaProxy: true
+    uuidProxy: avatar UUID who paid.
+    nameProxy: avatar name who paid.
 ```
 
 

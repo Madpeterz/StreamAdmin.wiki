@@ -19,8 +19,8 @@ Json Object
     package: Full package name, 
     port: Assigned port number, 
     server: ServerIP, 
-    uuid: avatar UUID, 
-    name: avatar Name,
+    uuid: rental owner avatar UUID, 
+    name: rental owner avatar Name,
     unixtime: EventHappened@unixtime,
     UID: rental UID,
     amount: amount paid

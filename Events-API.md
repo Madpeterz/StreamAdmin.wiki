@@ -26,6 +26,15 @@ Json Object
          amount: amount paid
 }
 ``` 
+Extended values:
+```
+- Renewing a stream for someone else.
+viaProxy: true
+uuidProxy: avatar UUID who paid.
+nameProxy: avatar name who paid.
+```
+
+
 these are all the fields that could be in a event, 
 please note depending on the event some fields maybe missing.
 

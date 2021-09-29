@@ -26,9 +26,9 @@ Json Object
          amount: amount paid
 }
 ``` 
-Extended values:
+Extended object values:
 ```
-- Renewing a stream for someone else.
+- Renewing a stream for someone else. [From: 1.0.2.4]
 viaProxy: true
 uuidProxy: avatar UUID who paid.
 nameProxy: avatar name who paid.

@@ -6,3 +6,10 @@ want to setup the following cronjobs
 /src/App/CronJob/CronTab.php -t ApiRequests
 ```
 each cronjob should be set to repeat once every 60 secs.
+
+
+once the cronjobs are going you can mute the output by adding
+```
+ > /dev/null
+``` 
+to the end of the commands

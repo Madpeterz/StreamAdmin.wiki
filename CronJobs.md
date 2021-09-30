@@ -12,7 +12,7 @@ each cronjob should be set to repeat once every 60 secs.
 
 once the cronjobs are going you can mute the output by adding
 ```
- > /dev/null
+ > /dev/null 2>&1
 ``` 
 to the end of the commands
 

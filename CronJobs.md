@@ -15,3 +15,6 @@ once the cronjobs are going you can mute the output by adding
  > /dev/null
 ``` 
 to the end of the commands
+
+
+once these are running you can remove the SL server object for them.

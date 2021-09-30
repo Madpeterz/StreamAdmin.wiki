@@ -1,4 +1,4 @@
-The following is marked: Unix,docker
+The following is marked: Unix,No-Docker
 
 if you are not running Streamadmin inside of docker and you want faster services then you will
 want to setup the following cronjobs

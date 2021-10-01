@@ -1,3 +1,6 @@
+The following is marked: Docker only
+Requires version: 1.0.2.4 or newer
+
 You can opt out of some SL server objects and use cron timers.
 
 Pros:

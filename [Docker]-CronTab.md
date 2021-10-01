@@ -17,7 +17,7 @@ To enable add the following to the stack
     cron:
         container_name: SA7Cron
         restart: always
-        image: madpeter/streamadmin_r7:dev
+        image: madpeter/streamadmin_r7:latest
         entrypoint: /bin/bash
         command: [".docker/CronEntrypoint.sh"]
         networks:

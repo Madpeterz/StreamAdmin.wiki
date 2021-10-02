@@ -1,4 +1,4 @@
-[Classic] [1.0.2.4]
+[1.0.2.4]
 
 if you are not running Streamadmin inside of docker and you want faster services then you will
 want to setup the following cronjobs

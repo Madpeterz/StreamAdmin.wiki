@@ -6,8 +6,8 @@ using Http and Cron you can speed up how fast messages and group invites are pro
 1. Enable HTTP on the bot and create a scoped token set to "+All" [HTTP-scoped-tokens](https://github.com/Madpeterz/SecondBot/wiki/HTTP-scoped-tokens)
 
 example:
-* _Name:_ ScopedToken1
-* _Value:_ t:**1234567890**,ws:+ALL
+* ScopedToken1
+* t:**1234567890**,ws:+ALL
 
 2. Update the bot config in Streamadmin
 3. pickup the old BotCommandQ SL server

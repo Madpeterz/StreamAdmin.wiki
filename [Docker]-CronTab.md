@@ -1,4 +1,4 @@
-[Docker] [1.0.2.4] [Cron]
+[Docker] [1.0.2.4]
 
 You can opt out of some SL server objects and use cron timers.
 

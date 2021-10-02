@@ -8,6 +8,7 @@ want to setup the following cronjobs
 /src/App/CronJob/CronTab.php -t=DetailsServer
 /src/App/CronJob/CronTab.php -t=ClientAutoSuspend
 /src/App/CronJob/CronTab.php -t=ApiRequests
+/src/App/CronJob/CronTab.php -t=BotcommandQ -b=false
 ```
 each cronjob should be set to repeat once every 60 secs.
 

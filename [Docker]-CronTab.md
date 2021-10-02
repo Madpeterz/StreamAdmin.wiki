@@ -25,6 +25,7 @@ To enable add the following to the stack
         - SA7Db
         - SA7Dbredis
         environment:
+        - SITE_HOST={SITEHOST}
         - CACHE_DRIVER=redis
         - SITE_CACHE_ENABLED=true
         - SITE_CACHE_REDIS_HOST=SA7Redis

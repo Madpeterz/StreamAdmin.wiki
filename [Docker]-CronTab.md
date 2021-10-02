@@ -35,5 +35,6 @@ To enable add the following to the stack
         - DB_USERNAME={DBUSERNANE}
         - DB_PASSWORD={DBPASSWORD}
         - INSTALL_OK=1
+        - CRON_FLAG_BOTQ=false
 ```
 and change the dbusername and dbpassword

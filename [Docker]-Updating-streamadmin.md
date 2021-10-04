@@ -15,5 +15,6 @@
 15. Click on "GO"
 16. Go back into Portainer
 17. Goto 'Images' Next to docker.io fill in "madpeter/streamadmin_r7:latest" and click "Pull the image"
-18. Goto 'Stacks' click on 'Streamadmin', then click on 'Editor' then click 'Update the stack'
+18. Goto 'Stacks' click on 'Streamadmin', 
+then click on 'Editor' **(Its at the top of the page)** then click 'Update the stack'
 19. Select the PHPmyadmin container and stop.

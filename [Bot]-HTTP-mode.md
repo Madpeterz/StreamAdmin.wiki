@@ -11,7 +11,14 @@ example:
 
 2. Update the bot config in Streamadmin
 3. pickup the old BotCommandQ SL server
-4. [In portainer] edit the "Streamadmin" stack and change ```command: [".docker/CronEntrypoint.sh"]``` to ```command: [".docker/CronEntrypointWithBot.sh"]```
+4. [In portainer] edit the "Streamadmin" stack and change 
+
+```".docker/CronEntrypoint.sh"``` 
+
+to 
+
+```".docker/CronEntrypointWithBot.sh"```
+
 5. [In classic] add the following -b=true to the bot command Q cron
 6. Make a test purchase to check the IM and group invite [if enabled] are sent correctly.
 

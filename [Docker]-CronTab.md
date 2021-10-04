@@ -23,13 +23,13 @@ To enable add the following to the stack
         - streamadmin
         depends_on:
         - SA7Db
-        - SA7Dbredis
+        - SA7redis
         environment:
         - SITE_HOST={SITEHOST}
         - CACHE_DRIVER=redis
         - SITE_CACHE_ENABLED=true
         - SITE_CACHE_REDIS_HOST=SA7Redis
-        - REDIS_HOST=SA7Dbredis
+        - REDIS_HOST=SA7redis
         - DB_HOST=SA7Db
         - DB_DATABASE=streamadmin
         - DB_USERNAME={DBUSERNANE}

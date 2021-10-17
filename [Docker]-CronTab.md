@@ -44,7 +44,7 @@ and change the dbusername and dbpassword
 | --| --|
 | *CronEntrypoint | DetailsServer, ClientAutoSuspend, ApiRequests, DynamicNotecards  | 
 | WithBot| + BotcommandQ |
-| AndExporter| + Excel info file (Hourly) |
+| [1.0.2.5] AndExporter| + Excel info file (Hourly) |
 
 *Required
 

@@ -47,6 +47,7 @@ and change the dbusername and dbpassword
 | ¤AndExporter| + Excel info file (Hourly) |
 
 *Required
+
 ¤Requires version: 1.0.2.5
 
 so for all features you would have

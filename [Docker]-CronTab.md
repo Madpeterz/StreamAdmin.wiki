@@ -50,6 +50,7 @@ and change the dbusername and dbpassword
 
 ¤Requires version: 1.0.2.5
 
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 so for all features you would have
 "CronEntrypoint " + "WithBot" + "AndExporter"
 

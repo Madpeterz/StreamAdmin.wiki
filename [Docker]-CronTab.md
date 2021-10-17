@@ -44,9 +44,10 @@ and change the dbusername and dbpassword
 | --| --|
 | *CronEntrypoint | DetailsServer, ClientAutoSuspend, ApiRequests, DynamicNotecards  | 
 | WithBot| + BotcommandQ |
-| [1.0.2.5] AndExporter| + Excel info file (Hourly) |
+| ¤AndExporter| + Excel info file (Hourly) |
 
 *Required
+¤Requires version: 1.0.2.5
 
 so for all features you would have
 "CronEntrypoint " + "WithBot" + "AndExporter"

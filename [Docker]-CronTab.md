@@ -54,19 +54,19 @@ and change the dbusername and dbpassword
 
 
 so for all features you would have
-"CronEntrypoint " + "WithBot" + "AndExporter"
+"CronEntrypoint" + "WithBot" + "AndExporter"
 
 or 
 
-"CronEntrypoint " + "AndExporter"
+"CronEntrypoint" + "AndExporter"
 
 or 
 
-"CronEntrypoint " + "WithBot"
+"CronEntrypoint" + "WithBot"
 
 or 
 
-"CronEntrypoint "
+"CronEntrypoint"
 
 Example:
 ``

@@ -39,7 +39,7 @@ To enable add the following to the stack
 and change the dbusername and dbpassword
 
 
-# Streamadmin docker cron entry points
+# Cron entrypoints
 | Name | Features |
 | --| --|
 | *CronEntrypoint | DetailsServer, ClientAutoSuspend, ApiRequests, DynamicNotecards  | 

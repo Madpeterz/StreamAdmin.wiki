@@ -72,3 +72,16 @@ Example:
 ``
         command: [".docker/CronEntrypointWithBotAndExporter.sh"]
 ``
+
+### Exporter
+
+when using the "AndExporter" please add
+
+```
+        volumes:
+          - type: bind
+            source: /export
+            target: /srv/export
+```
+
+to the end of the cron container

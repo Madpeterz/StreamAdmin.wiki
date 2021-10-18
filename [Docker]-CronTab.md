@@ -84,4 +84,11 @@ when using the "AndExporter" please add
             target: /export
 ```
 
+also add the following 2 ENV values
+
+```
+- EXPORT_MAX_BACKUPS=15
+- EXPORT_CRON_TIME=0 3 * * *
+```
+
 to the end of the cron container

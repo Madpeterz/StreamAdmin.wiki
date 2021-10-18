@@ -80,8 +80,8 @@ when using the "AndExporter" please add
 ```
         volumes:
           - type: bind
-            source: /export
-            target: /srv/export
+            source: /srv/export
+            target: /export
 ```
 
 to the end of the cron container

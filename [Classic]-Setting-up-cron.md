@@ -1,5 +1,18 @@
 [1.0.2.4]
 
+Crontab with cpanel sucks :P 
+
+
+### Cpanel broken path info
+```
+Edit the file: /src/App/CronJob/CronTab.php
+
+and change the path info 
+    
+define("ROOTFOLDER", "/srv/website/src");
+define("DEEPFOLDERPATH", "/srv/website");
+```
+
 if you are not running Streamadmin inside of docker and you want faster services then you will
 want to setup the following cronjobs
 ```

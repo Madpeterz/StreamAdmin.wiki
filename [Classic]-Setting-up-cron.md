@@ -1,9 +1,8 @@
 [1.0.2.4]
 
-Crontab with cpanel sucks :P 
+### Path setup
+Due to the way servers are setup you will need to hard set your path
 
-
-### Cpanel broken path info
 ```
 Edit the file: /src/App/CronJob/CronTab.php
 

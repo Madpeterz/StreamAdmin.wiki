@@ -3,10 +3,10 @@
 if you are not running Streamadmin inside of docker and you want faster services then you will
 want to setup the following cronjobs
 ```
-/src/App/CronJob/CronTab.php -t=DetailsServer
-/src/App/CronJob/CronTab.php -t=ClientAutoSuspend
-/src/App/CronJob/CronTab.php -t=ApiRequests
-/src/App/CronJob/CronTab.php -t=BotcommandQ -b=false
+/usr/local/bin/php /src/App/CronJob/CronTab.php -t=DetailsServer
+/usr/local/bin/php /src/App/CronJob/CronTab.php -t=ClientAutoSuspend
+/usr/local/bin/php /src/App/CronJob/CronTab.php -t=ApiRequests
+/usr/local/bin/php /src/App/CronJob/CronTab.php -t=BotcommandQ -b=false
 ```
 each cronjob should be set to repeat once every 60 secs.
 

@@ -18,4 +18,5 @@
 18. Goto 'Stacks' click on 'Streamadmin', 
 then click on 'Editor' **(Its at the top of the page)** then click 'Update the stack'
 19. Select the PHPmyadmin container and stop.
-20. [Skip if you dont have Redis enabled] Select the Redis container, select Exec option [4th] and enter redis-cli FLUSHALL
+20. [Skip if you dont have Redis enabled] Select the Redis container, select Exec option [4th] and enter ```redis-cli FLUSHALL```
+- if unable to connect then use putty and the direct command ```docker exec -it container-name redis-cli FLUSHALL```

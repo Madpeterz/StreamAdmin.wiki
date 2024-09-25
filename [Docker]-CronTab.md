@@ -1,4 +1,5 @@
-[1.0.2.4]
+[2.0.1.0]
+- please check the older edits for older versions
 
 You can opt out of some SL server objects and use cron timers.
 
@@ -6,6 +7,7 @@ Pros:
 + Faster updates
 + More often
 + Less SL http
++ Secondbot support
 
 Cons: 
 - Have to add some stuff to the stack
@@ -42,40 +44,16 @@ and change the dbusername and dbpassword
 # Cron entrypoints
 | Name | Features |
 | --| --|
-| *CronEntrypoint | DetailsServer, ClientAutoSuspend, ApiRequests, DynamicNotecards  | 
-| WithBot| + BotcommandQ |
-| ¤AndExporter| + Excel info file (Hourly) |
-
-*Required
-
-¤Requires version: 1.0.2.5
+| CronEntrypoint | DetailsServer, ApiRequests, DynamicNotecards, BotcommandQ  | 
+| Exporter | Excel info file (Hourly) |
 
 -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 
-
-so for all features you would have
-"CronEntrypoint" + "WithBot" + "AndExporter"
-
-or 
-
-"CronEntrypoint" + "AndExporter"
-
-or 
-
-"CronEntrypoint" + "WithBot"
-
-or 
-
-"CronEntrypoint"
-
-Example:
-``
-        command: [".docker/CronEntrypointWithBotAndExporter.sh"]
-``
-
 ### Exporter
 
-when using the "AndExporter" please add
+notes:
+make sure you bind the output folder so you can get to the file
+and this requires its own container along with the normal CronEntrypoint
 
 ```
         volumes:

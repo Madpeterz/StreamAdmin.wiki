@@ -1,4 +1,4 @@
-[Docker] [Classic] [Secondbot] [2.0.1.0]
+[Docker] [Secondbot] [2.0.1.0]
 
 using Http and Cron you can speed up how fast messages and group invites are processed skipping the SL server.
 
